@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#102b55">
+<title>LFP Boîte | Le Futur Président</title>
+<style>
+:root{--navy:#102b55;--blue:#1769d2;--pale:#eef4fc;--ink:#17243a;--muted:#66758b;--line:#dce5f0;--white:#fff;--red:#a83d36}*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}header{background:linear-gradient(120deg,#102b55,#1d65bd);color:white;padding:24px 20px 65px}.top,.hero{max-width:1050px;margin:auto}.brand{font-size:25px;font-weight:850;letter-spacing:.2px}.brand span{color:#a9d0ff}.hero{margin-top:42px}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:800;color:#bcd9ff}h1{font-size:clamp(32px,5vw,46px);line-height:1.08;margin:12px 0;max-width:650px}.hero p{color:#dceaff;max-width:560px;line-height:1.65;margin:0}main{max-width:1050px;margin:-35px auto 60px;padding:0 18px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 12px 35px #16345b0c}h2{font-size:21px;margin:0 0 7px}.sub{color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 22px}.auth-wrap{max-width:500px;margin:0 auto}.tabs{display:flex;gap:8px;margin:18px 0}.tab{flex:1;padding:11px;border:1px solid var(--line);background:#f7f9fc;color:var(--ink);border-radius:10px;font-weight:750;cursor:pointer}.tab.active{background:var(--navy);color:#fff;border-color:var(--navy)}label{display:block;font-size:13px;font-weight:750;margin:0 0 7px}input,textarea{width:100%;border:1px solid #d4deeb;border-radius:10px;padding:13px 14px;font:inherit;color:var(--ink);background:#fff;outline:none}input:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1769d21a}textarea{min-height:135px;resize:vertical}.field{margin-bottom:15px}.primary{width:100%;margin-top:8px;background:var(--navy);color:white;padding:14px;border:0;border-radius:10px;font-weight:800;font-size:15px;cursor:pointer}.primary:disabled{opacity:.55;cursor:not-allowed}.secondary{background:#fff;color:var(--navy);border:1px solid var(--line);padding:10px 13px;border-radius:9px;font-weight:750;cursor:pointer}.captcha-box{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 12px;margin-bottom:9px;border:1px solid var(--line);border-radius:10px;background:#f7f9fc;font-size:14px;font-weight:800}.captcha-refresh{border:0;background:transparent;color:var(--blue);font:inherit;font-size:12px;font-weight:750;cursor:pointer}.notice{font-size:12px;color:var(--muted);line-height:1.55;margin:14px 0 0}.status{padding:12px 14px;border-radius:10px;background:#eef4fc;color:#234c7b;font-size:13px;line-height:1.5;margin:14px 0}.status.error{background:#fff0ef;color:#9c342d}.status.success{background:#edf8f1;color:#24643b}.hidden{display:none!important}.layout{display:grid;grid-template-columns:1.35fr .8fr;gap:20px;align-items:start}.fields{display:grid;grid-template-columns:1fr 1fr;gap:15px}.full{grid-column:1/-1}.contact-item{padding:14px;border:1px solid var(--line);border-radius:12px;font-size:14px}.contact-item small{display:block;color:var(--muted);margin-bottom:4px}.inbox{margin-top:20px}.inbox-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.count{background:#eaf2ff;color:#1555a8;padding:5px 9px;border-radius:30px;font-size:12px;font-weight:800}.message{border:1px solid var(--line);border-radius:11px;padding:13px;margin-top:10px}.message strong{font-size:14px}.message small{display:block;color:var(--muted);margin:4px 0 8px}.message p{font-size:14px;line-height:1.5;margin:0;white-space:pre-wrap;overflow-wrap:anywhere}.empty{border:1px dashed #cbd7e6;border-radius:12px;padding:22px;text-align:center;color:var(--muted);font-size:13px}.accountbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px;padding:12px 14px;background:#eef4fc;border-radius:11px;font-size:13px}.accountbar strong{overflow-wrap:anywhere}.role{font-size:11px;font-weight:800;color:#1555a8;text-transform:uppercase;letter-spacing:.5px}footer{text-align:center;color:#7b8798;font-size:12px;padding:20px}@media(max-width:760px){.layout{grid-template-columns:1fr}.fields{grid-template-columns:1fr}.full{grid-column:auto}.card{padding:20px}.hero{margin-top:32px}}
+</style>
+</head>
+<body>
+<header><div class="top"><div class="brand">LFP Boîte</div></div><section class="hero"><div class="eyebrow">Espace de contact sécurisé</div><h1>Votre demande, en toute simplicité.</h1><p>Le Futur Président · 625 18 19 61</p></section></header>
+<main>
+<section class="layout">
+ <section class="card"><h2>Envoyer une demande</h2>
+ <form id="contactForm"><div class="fields">
+  <div class="field"><label for="nom">Prénoms et nom</label><input id="nom" required autocomplete="name" maxlength="120" placeholder="Votre nom complet"></div>
+  <div class="field"><label for="telephone">Numéro de téléphone</label><input id="telephone" type="tel" required autocomplete="tel" maxlength="30" placeholder="Votre numéro"></div>
+  <div class="field full"><label for="email">Adresse e-mail</label><input id="email" type="email" required autocomplete="email" maxlength="254" placeholder="Votre adresse e-mail"></div>
+  <div class="field full"><label for="message">Votre message</label><textarea id="message" required maxlength="5000" placeholder="Décrivez votre demande..."></textarea></div>
+ </div><button class="primary" id="sendButton" type="submit">Envoyer ma demande</button></form>
+ <div id="formStatus" class="status hidden" role="status" aria-live="polite"></div>
+ </section>
+ <aside class="card"><h2>Nous contacter</h2><p class="sub">Le Futur Président · 625 18 19 61</p><div class="contact-item"><small>E-mail</small><strong>lfpboite@gmail.com</strong></div></aside>
+</section>
+
+</main><footer>© <span id="year"></span> LFP Boîte</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+// Renseignez l’URL et la clé publique anon de votre projet Supabase.
+// Ne placez jamais la clé service_role dans ce fichier.
+const SUPABASE_URL = 'VOTRE_URL_SUPABASE';
+const SUPABASE_ANON_KEY = 'VOTRE_CLE_ANON_SUPABASE';
+const ADMIN_EMAIL = 'lfpboite@gmail.com';
+const configured = SUPABASE_URL.startsWith('https://') && SUPABASE_ANON_KEY !== 'VOTRE_CLE_ANON_SUPABASE';
+let supabaseClient = null;
+const form = document.getElementById('contactForm');
+const statusBox = document.getElementById('formStatus');
+function showStatus(el, message, type='') { el.textContent=message; el.className='status'+(type?' '+type:''); el.classList.remove('hidden'); }
+function hideStatus(el) { el.classList.add('hidden'); }
+if (configured && window.supabase) supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+form.addEventListener('submit', async (event) => {
+ event.preventDefault(); hideStatus(statusBox);
+ const row = { nom:document.getElementById('nom').value.trim(), telephone:document.getElementById('telephone').value.trim(), email:document.getElementById('email').value.trim(), message:document.getElementById('message').value.trim() };
+ if (!row.nom || !row.telephone || !row.email || !row.message) { showStatus(statusBox,'Veuillez remplir tous les champs.','error'); return; }
+ const button=document.getElementById('sendButton'); button.disabled=true;
+ try {
+  if (supabaseClient) {
+   const {error}=await supabaseClient.from('lfp_messages').insert(row);
+   if(error) throw error;
+   form.reset(); showStatus(statusBox,'Votre demande a bien été envoyée à LFP Boîte.','success');
+  } else {
+   const subject=encodeURIComponent('Nouvelle demande depuis LFP Boîte');
+   const body=encodeURIComponent(`Nom : ${row.nom}\nTéléphone : ${row.telephone}\nE-mail : ${row.email}\n\nMessage :\n${row.message}`);
+   window.location.href=`mailto:${ADMIN_EMAIL}?subject=${subject}&body=${body}`;
+   showStatus(statusBox,'Votre application e-mail va s’ouvrir avec votre demande préremplie. Vérifiez le message puis appuyez sur Envoyer.','success');
+  }
+ } catch(error) { showStatus(statusBox,error.message||'Impossible d’envoyer votre demande. Réessayez plus tard.','error'); }
+ finally { button.disabled=false; }
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script></body></html>
